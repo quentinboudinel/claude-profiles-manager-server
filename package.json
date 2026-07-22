@@ -1,0 +1,30 @@
+{
+  "name": "claude-profiles-manager-server",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Multi-user server for storing and sharing Claude Code profiles",
+  "type": "module",
+  "module": "src/index.ts",
+  "scripts": {
+    "dev": "bun --hot src/index.ts",
+    "start": "bun src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
+    "format": "oxfmt",
+    "format:check": "oxfmt --check",
+    "test": "bun test"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.0.0",
+    "@commitlint/config-conventional": "^19.0.0",
+    "@commitlint/types": "^19.0.0",
+    "@types/bun": "latest",
+    "lefthook": "^1.7.0",
+    "oxfmt": "^0.60.0",
+    "oxlint": "^1.75.0"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
