@@ -1,6 +1,6 @@
 {
   "name": "claude-profiles-manager-server",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "description": "Multi-user server for storing and sharing Claude Code profiles",
   "type": "module",
